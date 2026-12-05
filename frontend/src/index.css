@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Default Warm Neutral Enterprise Theme (#F6F4EE / #F1EFE8 / #FFFFFF / #ECEAE2 / #DDDAD1) */
+  :root {
+    --radius: 0.375rem;
+    --background: 246 244 238;        /* #F6F4EE Main application background */
+    --foreground: 37 42 49;           /* #252A31 Primary text */
+    --card: 255 255 255;              /* #FFFFFF Card background */
+    --card-foreground: 37 42 49;      /* #252A31 */
+    --popover: 255 255 255;           /* #FFFFFF */
+    --popover-foreground: 37 42 49;   /* #252A31 */
+    --sidebar: 236 234 226;           /* #ECEAE2 Sidebar background */
+    --secondary: 241 239 232;         /* #F1EFE8 Secondary background */
+    --secondary-foreground: 37 42 49; /* #252A31 */
+    --muted: 241 239 232;             /* #F1EFE8 */
+    --muted-foreground: 105 113 125;  /* #69717D Secondary text */
+    --primary: 82 107 98;             /* #526B62 Main accent */
+    --primary-foreground: 255 255 255;
+    --accent: 236 234 226;            /* #ECEAE2 Subtle hover surface */
+    --accent-foreground: 37 42 49;
+    --destructive: 185 74 72;         /* #B94A48 Critical */
+    --destructive-foreground: 255 255 255;
+    --border: 221 218 209;            /* #DDDAD1 Borders */
+    --input: 213 210 200;
+    --ring: 82 107 98;                /* #526B62 */
+
+    --status-success: 67 131 106;     /* #43836A */
+    --status-warning: 193 139 60;     /* #C18B3C */
+    --status-critical: 185 74 72;     /* #B94A48 */
+    --status-info: 88 122 154;        /* #587A9A */
+  }
+
+  /* Optional Low-Glare Charcoal Theme selectable in Settings */
+  .dark {
+    --background: 28 31 35;
+    --foreground: 230 232 235;
+    --card: 36 40 45;
+    --card-foreground: 230 232 235;
+    --popover: 36 40 45;
+    --popover-foreground: 230 232 235;
+    --sidebar: 24 27 31;
+    --secondary: 44 48 54;
+    --secondary-foreground: 220 223 228;
+    --muted: 44 48 54;
+    --muted-foreground: 152 160 172;
+    --primary: 120 151 138;
+    --primary-foreground: 24 27 31;
+    --accent: 49 54 61;
+    --accent-foreground: 230 232 235;
+    --destructive: 198 92 90;
+    --destructive-foreground: 255 255 255;
+    --border: 56 61 69;
+    --input: 64 70 79;
+    --ring: 120 151 138;
+
+    --status-success: 92 160 132;
+    --status-warning: 212 158 79;
+    --status-critical: 214 100 98;
+    --status-info: 112 150 184;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans text-[13px] leading-[1.5];
+  }
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--border));
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--muted-foreground) / 0.45);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

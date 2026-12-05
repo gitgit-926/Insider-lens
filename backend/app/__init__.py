@@ -1,0 +1,1 @@
+"""InsiderLens FastAPI application package."""
